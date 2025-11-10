@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冒險者之路 - 遊戲化原型</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header-bar">
+            <div class="title">冒險者之路 - 狀態總覽</div>
+        </div>
+
+        <div class="main-content">
+            <!-- 1. 角色狀態介面 (Character Status) -->
+            <div class="window character-status-window">
+                <div class="window-title">角色狀態</div>
+                <div class="status-content">
+                    <div class="char-portrait">
+                        <!-- 像素風格角色圖 -->
+                        <div class="level-tag">LV. 50</div>
+                    </div>
+                    <div class="attributes-panel">
+                        <div class="exp-bar-container">
+                            <div class="exp-label">EXP</div>
+                            <div class="exp-bar"><div class="exp-fill" style="width: 75%;"></div></div>
+                        </div>
+                        <div class="attribute-row">健康: <span class="value">85</span></div>
+                        <div class="attribute-row">智力: <span class="value">75</span></div>
+                        <div class="attribute-row">專注: <span class="value">68</span></div>
+                        <div class="attribute-row">耐力: <span class="value">85</span></div>
+                        <div class="attribute-row">閱歷: <span class="value">42</span></div>
+                        <div class="attribute-row">敏銳度: <span class="value">53</span></div>
+                        <div class="attribute-row">溫柔: <span class="value">61</span></div>
+                        <div class="attribute-row">信心: <span class="value">99</span></div>
+                        <div class="currency-row">
+                            <span class="gold">金幣: 7240</span>
+                            <span class="fp">FP: 89</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. 疲勞與動力介面 (Fatigue & Morale) -->
+            <div class="window fatigue-window">
+                <div class="window-title">疲勞和士氣</div>
+                <div class="fatigue-bar-row">
+                    <div class="fatigue-label">世俗疲勞</div>
+                    <div class="fatigue-bar red"><div class="fatigue-fill" style="width: 85%;"></div></div>
+                    <div class="fatigue-percent">85%</div>
+                </div>
+                <div class="fatigue-bar-row">
+                    <div class="fatigue-label">屬靈疲勞</div>
+                    <div class="fatigue-bar purple"><div class="fatigue-fill" style="width: 20%;"></div></div>
+                    <div class="fatigue-percent">20%</div>
+                </div>
+                <div class="debuff-panel">
+                    <div class.=

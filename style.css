@@ -1,0 +1,267 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #333;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background-image: url('https://i.imgur.com/g0t4w8q.png'); /* Placeholder for a simple stone wall texture */
+    background-size: cover;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.header-bar {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 10px;
+    background-color: #4b3832; /* Dark wood color */
+    border: 4px solid #8b5e3c; /* Wood border */
+    box-shadow: 0 4px 0 #2c1e19;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffcc66;
+    text-shadow: 2px 2px #000;
+}
+
+/* General Window Style (RO/MapleStory inspired) */
+.window {
+    background-color: #2c2c2c; /* Dark background for content */
+    border: 4px solid #8b5e3c; /* Wood border */
+    box-shadow: 6px 6px 0 #1a1a1a;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.window-title {
+    background-color: #4b3832; /* Dark wood color */
+    color: #ffcc66;
+    padding: 5px 10px;
+    margin: -15px -15px 15px -15px;
+    border-bottom: 4px solid #8b5e3c;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 1px 1px #000;
+}
+
+/* Character Status Window */
+.character-status-window {
+    grid-column: 1 / 2;
+}
+
+.status-content {
+    display: flex;
+    gap: 20px;
+}
+
+.char-portrait {
+    width: 120px;
+    height: 160px;
+    background-color: #666;
+    border: 2px solid #8b5e3c;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    color: #ccc;
+}
+
+.level-tag {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    background-color: #ffcc66;
+    color: #4b3832;
+    padding: 2px 5px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 2px solid #8b5e3c;
+}
+
+.attributes-panel {
+    flex-grow: 1;
+    font-size: 14px;
+}
+
+.exp-bar-container {
+    margin-bottom: 10px;
+}
+
+.exp-bar {
+    height: 10px;
+    background-color: #444;
+    border: 1px solid #8b5e3c;
+}
+
+.exp-fill {
+    height: 100%;
+    background-color: #00ff00; /* Green EXP bar */
+}
+
+.currency-row {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.gold {
+    color: #ffcc00;
+    margin-right: 15px;
+}
+
+.fp {
+    color: #99ccff;
+}
+
+/* Fatigue Window */
+.fatigue-window {
+    grid-column: 2 / 3;
+}
+
+.fatigue-bar-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.fatigue-label {
+    width: 80px;
+    font-size: 14px;
+    color: #ffcc66;
+}
+
+.fatigue-bar {
+    flex-grow: 1;
+    height: 12px;
+    border: 1px solid #8b5e3c;
+    margin: 0 10px;
+}
+
+.fatigue-bar.red { background-color: #444; }
+.fatigue-bar.purple { background-color: #444; }
+
+.fatigue-fill {
+    height: 100%;
+}
+
+.fatigue-bar.red .fatigue-fill { background-color: #ff0000; }
+.fatigue-bar.purple .fatigue-fill { background-color: #9933ff; }
+
+.fatigue-percent {
+    width: 40px;
+    font-size: 12px;
+}
+
+.debuff-panel {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #444;
+}
+
+.debuff-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ff6666;
+    margin-bottom: 5px;
+}
+
+.debuff-icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    background-color: #ff6666;
+    border: 2px solid #8b5e3c;
+    text-align: center;
+    line-height: 24px;
+    font-weight: bold;
+    color: #000;
+    margin-right: 5px;
+    cursor: help;
+}
+
+/* Quest List Window */
+.quest-list-window {
+    grid-column: 1 / -1;
+}
+
+.quest-tabs {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.tab-button {
+    background-color: #4b3832;
+    color: #ffcc66;
+    border: 2px solid #8b5e3c;
+    padding: 5px 15px;
+    cursor: pointer;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.tab-button.active {
+    background-color: #8b5e3c;
+    color: #fff;
+}
+
+.quest-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #444;
+    font-size: 14px;
+}
+
+.quest-item:last-child {
+    border-bottom: none;
+}
+
+.quest-name {
+    flex-grow: 1;
+}
+
+.reward {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.reward.fp { color: #99ccff; }
+.reward.gold { color: #ffcc00; }
+.reward.exp { color: #00ff00; }
+.reward.health { color: #ff6666; }
+
+.complete-btn {
+    background-color: #009900;
+    color: #fff;
+    border: 2px solid #006600;
+    padding: 3px 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.quest-item.completed .quest-name,
+.quest-item.completed .reward {
+    color: #888;
+    text-decoration: line-through;
+}
+
+.completed-text {
+    color: #00ff00;
+    font-weight: bold;
+}
+
+.quest-item.completed .complete-btn {
+    display: none;
+}
